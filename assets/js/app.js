@@ -13,7 +13,7 @@ const leadForm = document.getElementById("leadForm");
 const formStatus = document.getElementById("formStatus");
 
 // TODO: hier deine n8n Webhook-URL eintragen
-const N8N_WEBHOOK_URL = "https://YOUR-N8N-DOMAIN/webhook/lead-demo";
+const N8N_WEBHOOK_URL = "https://oli4zen.app.n8n.cloud/webhook/lead-demo";
 
 // UI helpers
 function addMsg(text, who = "bot") {
