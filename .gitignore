@@ -1,0 +1,16 @@
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Node (falls später verwendet)
+node_modules/
+
