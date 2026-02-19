@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lead Response Demo</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="wrap">
+      <h1>Lead Response Demo</h1>
+      <p>Teste Kontaktkanäle: Chat, WhatsApp, Formular, E-Mail.</p>
+      <div class="cta-row">
+        <a class="btn" id="openChatBtn" href="#">Chat öffnen</a>
+        <a class="btn" href="https://wa.me/41XXXXXXXXXX" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a class="btn" href="mailto:hello@deinedomain.ch">E-Mail</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="card">
+        <h2>Kontaktformular</h2>
+        <form id="leadForm">
+          <div class="grid">
+            <label>
+              Name
+              <input name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Telefon
+              <input name="phone" autocomplete="tel" />
+            </label>
+            <label class="full">
+              E-Mail
+              <input name="email" type="email" autocomplete="email" required />
+            </label>
+            <label class="full">
+              Nachricht
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+          </div>
+          <button class="btn" type="submit">Senden</button>
+          <p class="hint" id="formStatus"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Chat Box -->
+    <div id="chatBox" class="chat hidden" aria-hidden="true">
+      <div class="chat-header">
+        <strong>Chat</strong>
+        <button id="closeChatBtn" class="x" aria-label="Schliessen">×</button>
+      </div>
+      <div id="chatLog" class="chat-log"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" placeholder="Nachricht..." autocomplete="off" required />
+        <button class="btn" type="submit">Senden</button>
+      </form>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
